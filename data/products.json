@@ -9,7 +9,12 @@
         "/img/uploads/mate-rojo-1.jpg",
         "/img/uploads/mate-rojo-2.jpg"
       ],
-      "atributos": [],
+      "atributos": [
+        {
+          "nombre": "Color",
+          "valor": "Marron Borravino"
+        }
+      ],
       "sin_stock": false,
       "link_pago": ""
     },
