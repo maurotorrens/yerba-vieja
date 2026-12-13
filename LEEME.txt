@@ -1,0 +1,14 @@
+YERBA VIEJA - Tienda lista para subir a Netlify con panel de administración
+
+Contenido:
+  index.html        La página de la tienda
+  data/             Productos y ajustes (se editan desde el panel /admin)
+  img/uploads/      Fotos que subís desde el panel
+  img/assets/       Imágenes de diseño (logo, muñequitos)
+  admin/            El panel de administración (Decap CMS)
+
+IMPORTANTE:
+  1) No abras index.html con doble clic: necesita estar en Netlify (o un servidor) para leer los datos.
+  2) Antes de subir, cambiá en admin/config.yml la línea "repo:" por TU-USUARIO/yerba-vieja.
+
+Seguí la guía paso a paso que te pasó Claude.

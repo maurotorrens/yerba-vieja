@@ -1,0 +1,113 @@
+# Panel de administración de Yerba Vieja (Decap CMS)
+# IMPORTANTE: cambiá "TU-USUARIO-DE-GITHUB/yerba-vieja" por tu usuario y el nombre del repositorio.
+backend:
+  name: github
+  repo: TU-USUARIO-DE-GITHUB/yerba-vieja
+  branch: main
+
+locale: es
+media_folder: img/uploads
+public_folder: /img/uploads
+
+collections:
+  - name: tienda
+    label: Tienda
+    files:
+      # ---------------------------------------------------------------- PRODUCTOS
+      - name: productos
+        label: Productos
+        file: data/products.json
+        fields:
+          - label: "Productos (el orden de esta lista es el de 'Más relevantes': arrastrá para reordenar)"
+            name: productos
+            widget: list
+            summary: "{{fields.nombre}} · ${{fields.precio}}"
+            fields:
+              - { label: Nombre, name: nombre, widget: string, hint: "Si cambiás el nombre de un producto, revisá que coincida en la sección 'Ajustes → Test del matero'." }
+              - { label: Categoría, name: categoria, widget: select, options: ["Mates", "Bombillas", "Materas", "Combos"] }
+              - { label: "Precio con tarjeta (precio de lista)", name: precio, widget: number, value_type: int, min: 0, hint: "El precio de transferencia se calcula solo, restando el descuento de Ajustes." }
+              - { label: Descripción, name: descripcion, widget: text, required: false }
+              - label: "Fotos (la primera es la principal; la segunda se ve al pasar el cursor)"
+                name: fotos
+                widget: list
+                required: false
+                field: { label: Foto, name: foto, widget: image }
+              - label: "Atributos (material, color, medidas, etc.)"
+                name: atributos
+                widget: list
+                required: false
+                summary: "{{fields.nombre}}: {{fields.valor}}"
+                fields:
+                  - { label: Atributo, name: nombre, widget: string, hint: "Ej: Material" }
+                  - { label: Valor, name: valor, widget: string, hint: "Ej: Algarrobo" }
+              - { label: "Sin stock", name: sin_stock, widget: boolean, default: false, required: false }
+              - { label: "Link de pago de Mercado Pago (solo productos de más de $30.000)", name: link_pago, widget: string, required: false }
+
+      # ---------------------------------------------------------------- AJUSTES
+      - name: ajustes
+        label: "Ajustes de la tienda"
+        file: data/settings.json
+        fields:
+          - { label: "WhatsApp (con código de país y área, sin + ni espacios)", name: whatsapp, widget: string, hint: "Ej: 5493364602977" }
+          - { label: "Instagram (usuario, sin @)", name: instagram, widget: string }
+          - { label: "TikTok (usuario, sin @)", name: tiktok, widget: string, required: false }
+          - { label: "Descuento por transferencia (%)", name: descuento_transferencia, widget: number, value_type: int, min: 0, max: 90 }
+          - { label: "Los productos con precio de transferencia hasta este monto se pagan solo por transferencia o efectivo ($)", name: limite_solo_transferencia, widget: number, value_type: int, min: 0 }
+          - label: "Cartel de arriba (textos que pasan)"
+            name: anuncio
+            widget: list
+            field: { label: Texto, name: texto, widget: string }
+          - label: "Carrusel de fotos"
+            name: carrusel
+            widget: list
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: Foto, name: imagen, widget: image }
+              - { label: Título, name: titulo, widget: string }
+              - { label: "Descripción de la foto (para accesibilidad)", name: alt, widget: string, required: false }
+          - label: "Preguntas frecuentes"
+            name: preguntas
+            widget: list
+            summary: "{{fields.pregunta}}"
+            fields:
+              - { label: Pregunta, name: pregunta, widget: string }
+              - { label: Respuesta, name: respuesta, widget: text }
+              - { label: "Link del reel de Instagram", name: reel, widget: string, required: false }
+          - label: "Opiniones de clientes (la sección aparece sola cuando hay al menos una)"
+            name: opiniones
+            widget: list
+            required: false
+            summary: "{{fields.nombre}}"
+            fields:
+              - { label: Nombre, name: nombre, widget: string, required: false }
+              - { label: Texto, name: texto, widget: text, required: false }
+              - { label: "Captura del mensaje", name: imagen, widget: image, required: false }
+          - label: "Test: ¿Qué tipo de matero sos?"
+            name: test
+            widget: object
+            hint: "Para cada perfil: la foto del resultado y los mates que recomienda (el nombre debe ser igual al del producto)."
+            fields:
+              - label: "El Matero Clásico"
+                name: clasico
+                widget: object
+                fields:
+                  - { label: Foto, name: foto, widget: image, required: false }
+                  - { label: "Productos recomendados", name: productos, widget: list, field: { label: "Nombre del producto", name: p, widget: string } }
+              - label: "El Matero Elegante"
+                name: elegante
+                widget: object
+                fields:
+                  - { label: Foto, name: foto, widget: image, required: false }
+                  - { label: "Productos recomendados", name: productos, widget: list, field: { label: "Nombre del producto", name: p, widget: string } }
+              - label: "El Matero Auténtico"
+                name: autentico
+                widget: object
+                fields:
+                  - { label: Foto, name: foto, widget: image, required: false }
+                  - { label: "Productos recomendados", name: productos, widget: list, field: { label: "Nombre del producto", name: p, widget: string } }
+              - label: "El Matero Práctico"
+                name: practico
+                widget: object
+                fields:
+                  - { label: Foto, name: foto, widget: image, required: false }
+                  - { label: "Productos recomendados", name: productos, widget: list, field: { label: "Nombre del producto", name: p, widget: string } }

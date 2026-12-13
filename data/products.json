@@ -1,0 +1,354 @@
+{
+  "productos": [
+    {
+      "nombre": "Imperial de Alpaca Cincelado",
+      "categoria": "Mates",
+      "precio": 35294,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Imperial Alpaca liso cuero labrado",
+      "categoria": "Mates",
+      "precio": 35294,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Torpedo Alpaca cincelado",
+      "categoria": "Mates",
+      "precio": 32941,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Torpedo Alpaca cincelado doble bronce",
+      "categoria": "Mates",
+      "precio": 37647,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Torpedo Alpaca liso",
+      "categoria": "Mates",
+      "precio": 28235,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Torpedo Cincelado en Lacre",
+      "categoria": "Mates",
+      "precio": 44706,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Mate Campero",
+      "categoria": "Mates",
+      "precio": 47059,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Criollo",
+      "categoria": "Mates",
+      "precio": 16471,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Camionero de Algarrobo Laqueado",
+      "categoria": "Mates",
+      "precio": 19412,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Imperial de Acero liso",
+      "categoria": "Mates",
+      "precio": 28235,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Imperial de Algarrobo Guarda Acero",
+      "categoria": "Mates",
+      "precio": 29412,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Mate Galleta",
+      "categoria": "Mates",
+      "precio": 23530,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Mate Criollo Uruguayo",
+      "categoria": "Mates",
+      "precio": 35294,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Bombilla acero mini",
+      "categoria": "Bombillas",
+      "precio": 6471,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Bombilla acero",
+      "categoria": "Bombillas",
+      "precio": 6471,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Bombilla acero recta",
+      "categoria": "Bombillas",
+      "precio": 6471,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Bombilla acero trenzada",
+      "categoria": "Bombillas",
+      "precio": 6471,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Bombilla resorte",
+      "categoria": "Bombillas",
+      "precio": 2353,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Bombillón acero pico de loro",
+      "categoria": "Bombillas",
+      "precio": 8235,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Matera Ecocuero",
+      "categoria": "Materas",
+      "precio": 17647,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Matera Cuero negra",
+      "categoria": "Materas",
+      "precio": 37647,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Matera Cuero Marrón",
+      "categoria": "Materas",
+      "precio": 41176,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo Cuero Negro y Torpedo en lacre",
+      "categoria": "Combos",
+      "precio": 81176,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo Cuero Negro y Imperial algarrobo",
+      "categoria": "Combos",
+      "precio": 68235,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo Cuero Negro y Imperial liso",
+      "categoria": "Combos",
+      "precio": 72941,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo Cuero Negro y Camionero",
+      "categoria": "Combos",
+      "precio": 58824,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo Cuero Marrón y Criollo",
+      "categoria": "Combos",
+      "precio": 58824,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo Cuero Marrón y Imperial liso",
+      "categoria": "Combos",
+      "precio": 76471,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo Cuero Marrón y Torpedo en lacre",
+      "categoria": "Combos",
+      "precio": 82353,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo Cuero Marrón y Imperial algarrobo",
+      "categoria": "Combos",
+      "precio": 70588,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo Cuero Marrón y Camionero",
+      "categoria": "Combos",
+      "precio": 63529,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo ecocuero y Criollo",
+      "categoria": "Combos",
+      "precio": 36471,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo ecocuero y Imperial algarrobo",
+      "categoria": "Combos",
+      "precio": 50000,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo ecocuero y Imperial liso",
+      "categoria": "Combos",
+      "precio": 54118,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "nombre": "Combo ecocuero y Camionero",
+      "categoria": "Combos",
+      "precio": 41176,
+      "descripcion": "",
+      "fotos": [],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    }
+  ]
+}

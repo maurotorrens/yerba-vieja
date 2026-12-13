@@ -1,0 +1,108 @@
+{
+  "whatsapp": "5493364602977",
+  "instagram": "yerbavieja.mates",
+  "tiktok": "yerbavieja.mates",
+  "descuento_transferencia": 15,
+  "limite_solo_transferencia": 30000,
+  "anuncio": [
+    "Envíos a todo el país con Andreani",
+    "A domicilio o a sucursal",
+    "15% OFF pagando con transferencia"
+  ],
+  "carrusel": [
+    {
+      "imagen": "/img/uploads/carrusel-1.jpg",
+      "titulo": "Mates de cuero con virola labrada",
+      "alt": "Cuatro mates de cuero, dos negros y dos rojos, con virolas plateadas labradas"
+    },
+    {
+      "imagen": "/img/uploads/carrusel-2.jpg",
+      "titulo": "Mate de cuero negro con virola cincelada",
+      "alt": "Mate de cuero negro con virola cincelada y bombilla de acero"
+    },
+    {
+      "imagen": "/img/uploads/carrusel-3.jpg",
+      "titulo": "Mate de cuero negro con bombilla",
+      "alt": "Mano sosteniendo un mate de cuero negro con bombilla, con el texto: Tu compañero de todos los días"
+    },
+    {
+      "imagen": "/img/uploads/carrusel-4.jpg",
+      "titulo": "Calabaza con funda de cuero",
+      "alt": "Mate de calabaza con funda de cuero marrón cosida a mano"
+    },
+    {
+      "imagen": "/img/uploads/carrusel-5.jpg",
+      "titulo": "Calabaza con virola y funda de cuero natural",
+      "alt": "Mate de calabaza con virola metálica y funda de cuero natural"
+    },
+    {
+      "imagen": "/img/uploads/carrusel-6.jpg",
+      "titulo": "Matera de cuero negra",
+      "alt": "Matera de cuero negra con manija y costuras claras"
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Cómo curo un mate de algarrobo?",
+      "respuesta": "Se cura primero con manteca o aceite, que tiene que absorber por más de 12 horas. Después, si se puede, le ponemos yerba usada con agua.",
+      "reel": "https://www.instagram.com/p/DA6-yv1yZi1/"
+    },
+    {
+      "pregunta": "¿Cómo curo un mate de calabaza?",
+      "respuesta": "Primero agua caliente. Raspamos, ponemos yerba vieja con agua y lo dejamos 24 horas. Después raspamos, dejamos secar y repetimos el proceso durante 2 o 3 días.",
+      "reel": "https://www.instagram.com/p/DEgRFTgyM-f/"
+    },
+    {
+      "pregunta": "¿Cómo cuido mi mate para que dure?",
+      "respuesta": "Mirá el paso a paso en el reel.",
+      "reel": "https://www.instagram.com/p/DDnopgWSK-2/"
+    },
+    {
+      "pregunta": "¿Cómo saco los hongos del mate?",
+      "respuesta": "Ponemos un poco de alcohol adentro del mate y le acercamos un fósforo. Dejamos que el fuego se consuma, raspamos y ponemos yerba como en un curado tradicional.",
+      "reel": "https://www.instagram.com/p/DSBdsX9jH4t/"
+    },
+    {
+      "pregunta": "¿Para qué sirve la montañita?",
+      "respuesta": "Sirve para que la yerba dure más y para lograr más espuma. En el reel te muestro la técnica del reloj.",
+      "reel": "https://www.instagram.com/p/DLV5LNkS_cl/"
+    },
+    {
+      "pregunta": "¿Cómo limpio las bombillas?",
+      "respuesta": "Mirá el paso a paso en el reel.",
+      "reel": "https://www.instagram.com/p/C79YW7QRwgv/"
+    }
+  ],
+  "opiniones": [],
+  "test": {
+    "clasico": {
+      "foto": "/img/uploads/carrusel-4.jpg",
+      "productos": [
+        "Imperial de Algarrobo Guarda Acero",
+        "Torpedo Alpaca cincelado"
+      ]
+    },
+    "elegante": {
+      "foto": "/img/uploads/carrusel-2.jpg",
+      "productos": [
+        "Torpedo Cincelado en Lacre",
+        "Imperial de Alpaca Cincelado"
+      ]
+    },
+    "autentico": {
+      "foto": "/img/uploads/carrusel-5.jpg",
+      "productos": [
+        "Criollo",
+        "Mate Galleta",
+        "Mate Criollo Uruguayo"
+      ]
+    },
+    "practico": {
+      "foto": "/img/uploads/carrusel-3.jpg",
+      "productos": [
+        "Camionero de Algarrobo Laqueado",
+        "Imperial de Algarrobo Guarda Acero"
+      ]
+    }
+  }
+}
