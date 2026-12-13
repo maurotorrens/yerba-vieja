@@ -35,8 +35,22 @@
       "categoria": "Mates",
       "precio": 32941,
       "descripcion": "",
-      "fotos": [],
-      "atributos": [],
+      "fotos": [
+        "/img/uploads/img_3231.jpeg",
+        "/img/uploads/img_3232.jpeg",
+        "/img/uploads/img_3234.jpeg",
+        "/img/uploads/img_3233.jpeg"
+      ],
+      "atributos": [
+        {
+          "nombre": "Color",
+          "valor": "Negro"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Marrón borravino"
+        }
+      ],
       "sin_stock": false,
       "link_pago": ""
     },
