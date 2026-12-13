@@ -5,7 +5,9 @@
       "categoria": "Mates",
       "precio": 35294,
       "descripcion": "",
-      "fotos": [],
+      "fotos": [
+        "/img/uploads/img_5411.heic"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
