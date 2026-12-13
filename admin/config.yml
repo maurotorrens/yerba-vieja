@@ -2,7 +2,7 @@
 # IMPORTANTE: cambiá "TU-USUARIO-DE-GITHUB/yerba-vieja" por tu usuario y el nombre del repositorio.
 backend:
   name: github
-  repo: TU-USUARIO-DE-GITHUB/yerba-vieja
+  repo: maurotorrens/yerba-vieja
   branch: main
 
 locale: es
