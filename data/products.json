@@ -23,7 +23,9 @@
       "categoria": "Mates",
       "precio": 35294,
       "descripcion": "",
-      "fotos": [],
+      "fotos": [
+        "/img/uploads/d57a18a3-74fc-49c7-acb0-a7654eba0e27.jpeg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
