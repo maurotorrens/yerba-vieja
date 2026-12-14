@@ -4,11 +4,14 @@
       "nombre": "Imperial de Alpaca Cincelado",
       "categoria": "Mates",
       "precio": 35294,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Mate imperial de calabaza, con virola de alpaca cincelada y revestimiento de cuero en color marrón borravino. Su diseño combina la forma tradicional imperial con detalles de cincelado en la terminación metálica.",
+      "fotos": [
+        "/img/uploads/img_5411.jpg",
+        "/img/uploads/img_5412.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
-      "link_pago": ""
+      "link_pago": "https://mpago.li/14aqUvk"
     },
     {
       "nombre": "Imperial Alpaca liso cuero labrado",
