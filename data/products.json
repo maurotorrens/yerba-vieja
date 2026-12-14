@@ -14,6 +14,18 @@
       "link_pago": ""
     },
     {
+      "sin_stock": false,
+      "nombre": "Imperial de Alpaca Liso",
+      "categoria": "Mates",
+      "descripcion": "Mate imperial de alpaca liso revestido con cuero de color marrón borravino.",
+      "precio": 35294,
+      "fotos": [
+        "/img/uploads/img_3236.jpg",
+        "/img/uploads/img_3237.jpg",
+        "/img/uploads/img_3238.jpg"
+      ]
+    },
+    {
       "nombre": "Imperial Virola de Alpaca Lisa Cuero Labrado",
       "categoria": "Mates",
       "precio": 35294,
@@ -282,41 +294,49 @@
       "link_pago": ""
     },
     {
-      "nombre": "Combo Cuero Negro y Torpedo en lacre",
+      "nombre": "Combo Cuero Negro y Torpedo en Lacre",
       "categoria": "Combos",
       "precio": 81176,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de cuero negro, un mate torpedo cincelado en color lacre y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/a0cfe97d-568a-4f82-a610-e5d4ff37b245.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Combo Cuero Negro y Imperial algarrobo",
+      "nombre": "Combo Cuero Negro e Imperial algarrobo",
       "categoria": "Combos",
       "precio": 68235,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de cuero negro, un mate imperial de algarrobo y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/9dd3d7a0-44ff-4f18-b262-df9779772e38.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Combo Cuero Negro y Imperial liso",
+      "nombre": "Combo Cuero Negro e Imperial liso",
       "categoria": "Combos",
       "precio": 72941,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de cuero negro, un mate imperial liso y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/fefb3ed7-b1a8-4fa0-914e-425e14bbbdea.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Combo Cuero Negro y Camionero",
+      "nombre": "Combo Cuero Negro y Camionero de Alagarrobo",
       "categoria": "Combos",
       "precio": 58824,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de cuero negro, un mate camionero de algarrobo y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/0aa718c3-80c2-4584-82c7-9eb569110954.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
@@ -325,18 +345,22 @@
       "nombre": "Combo Cuero Marrón y Criollo",
       "categoria": "Combos",
       "precio": 58824,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de cuero marrón, un mate criollo y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/d1d8325b-826c-4af9-a477-0d2528703b29.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Combo Cuero Marrón y Imperial liso",
+      "nombre": "Combo Cuero Marrón e Imperial liso",
       "categoria": "Combos",
       "precio": 76471,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de cuero marrón, un mate imperial liso y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/c4374ec6-4a2f-4774-8476-05670aba9e52.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
@@ -345,68 +369,82 @@
       "nombre": "Combo Cuero Marrón y Torpedo en lacre",
       "categoria": "Combos",
       "precio": 82353,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de cuero marrón, un mate torpedo cincelado en color lacre y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/94c1cc69-4113-4aed-aaf9-bdf00811b091.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Combo Cuero Marrón y Imperial algarrobo",
+      "nombre": "Combo Cuero Marrón e Imperial Algarrobo",
       "categoria": "Combos",
       "precio": 70588,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de cuero marrón, un mate imperial de algarrobo y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/3df2ddc0-16cb-4a7e-a9ab-1f1d84afe8cf.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Combo Cuero Marrón y Camionero",
+      "nombre": "Combo Cuero Marrón y Camionero de Algarrobo",
       "categoria": "Combos",
       "precio": 63529,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de cuero marrón, un mate camionero de algarrobo y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/7ae78847-d134-4b43-adaa-c29d03f80ef9.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Combo ecocuero y Criollo",
+      "nombre": "Combo Ecocuero y Criollo",
       "categoria": "Combos",
       "precio": 36471,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de ecocuero, un mate criollo y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/8ce60f17-9ed7-4f25-9c4b-abf683abc7df.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Combo ecocuero y Imperial algarrobo",
+      "nombre": "Combo Ecocuero e Imperial de Algarrobo",
       "categoria": "Combos",
       "precio": 50000,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de ecocuero, un mate imperial de algarrobo y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/bb16e905-bd5d-4e5f-9dd8-5aaa09be8bd6.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Combo ecocuero y Imperial liso",
+      "nombre": "Combo Ecocuero e Imperial liso",
       "categoria": "Combos",
       "precio": 54118,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de ecocuero, un mate imperial liso y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/5abb5a23-85ec-4d0a-b3e9-ae3427757477.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Combo ecocuero y Camionero",
+      "nombre": "Combo Ecocuero y Camionero de Algarrobo",
       "categoria": "Combos",
       "precio": 41176,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Combo matero que incluye matera de ecocuero, un mate camionero de algarrobo y una bombilla de acero inoxidable a elección.",
+      "fotos": [
+        "/img/uploads/6b87bf8a-f6a5-4712-ad7a-28cd3195dad8.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
