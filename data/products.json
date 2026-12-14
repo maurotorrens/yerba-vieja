@@ -38,6 +38,20 @@
       "link_pago": ""
     },
     {
+      "nombre": "Imperial de Acero Liso",
+      "categoria": "Mates",
+      "precio": 28235,
+      "descripcion": "Mate imperial de acero inoxidable, con virola lisa del mismo material y cuerpo de forma tradicional imperial. Su diseño presenta un acabado uniforme color negro.",
+      "fotos": [
+        "/img/uploads/img_1644.jpg",
+        "/img/uploads/img_5386.jpg",
+        "/img/uploads/c89f6e50-e1b8-4684-a827-a714d0dff4b6.jpg"
+      ],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
       "nombre": "Torpedo de Alpaca Cincelado",
       "categoria": "Mates",
       "precio": 32941,
@@ -94,18 +108,6 @@
       "link_pago": ""
     },
     {
-      "nombre": "Criollo Coquito",
-      "categoria": "Mates",
-      "precio": 16471,
-      "descripcion": "Mate criollo tipo coquito, elaborado en calabaza y con base de cuero crudo. Su diseño conserva la forma tradicional de cuerpo bajo y redondeado.",
-      "fotos": [
-        "/img/uploads/img_3244.jpg"
-      ],
-      "atributos": [],
-      "sin_stock": false,
-      "link_pago": ""
-    },
-    {
       "nombre": "Camionero de Algarrobo Laqueado",
       "categoria": "Mates",
       "precio": 19412,
@@ -113,20 +115,6 @@
       "fotos": [
         "/img/uploads/img_1636.jpg",
         "/img/uploads/img_1641.jpg"
-      ],
-      "atributos": [],
-      "sin_stock": false,
-      "link_pago": ""
-    },
-    {
-      "nombre": "Imperial de Acero Liso",
-      "categoria": "Mates",
-      "precio": 28235,
-      "descripcion": "Mate imperial de acero inoxidable, con virola lisa del mismo material y cuerpo de forma tradicional imperial. Su diseño presenta un acabado uniforme color negro.",
-      "fotos": [
-        "/img/uploads/img_1644.jpg",
-        "/img/uploads/img_5386.jpg",
-        "/img/uploads/c89f6e50-e1b8-4684-a827-a714d0dff4b6.jpg"
       ],
       "atributos": [],
       "sin_stock": false,
@@ -145,6 +133,30 @@
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
+    },
+    {
+      "nombre": "Criollo Coquito",
+      "categoria": "Mates",
+      "precio": 16471,
+      "descripcion": "Mate criollo tipo coquito, elaborado en calabaza y con base de cuero crudo. Su diseño conserva la forma tradicional de cuerpo bajo y redondeado.",
+      "fotos": [
+        "/img/uploads/img_3244.jpg"
+      ],
+      "atributos": [],
+      "sin_stock": false,
+      "link_pago": ""
+    },
+    {
+      "sin_stock": false,
+      "nombre": "Criollo con Base de Pelo",
+      "descripcion": "Mate criollo de calabaza, con base revestida en cuero con terminación de pelo. Conserva la forma tradicional criolla.",
+      "categoria": "Mates",
+      "precio": 21176,
+      "fotos": [
+        "/img/uploads/img_3226.jpg",
+        "/img/uploads/img_3227.jpg",
+        "/img/uploads/img_3230.jpg"
+      ]
     },
     {
       "nombre": "Mate Galleta",
@@ -177,18 +189,6 @@
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
-    },
-    {
-      "sin_stock": false,
-      "nombre": "Criollo con Base de Pelo",
-      "descripcion": "Mate criollo de calabaza, con base revestida en cuero con terminación de pelo. Conserva la forma tradicional criolla.",
-      "categoria": "Mates",
-      "precio": 21176,
-      "fotos": [
-        "/img/uploads/img_3226.jpg",
-        "/img/uploads/img_3227.jpg",
-        "/img/uploads/img_3230.jpg"
-      ]
     },
     {
       "nombre": "Bombilla Acero inox Pico de Loro Mini",
