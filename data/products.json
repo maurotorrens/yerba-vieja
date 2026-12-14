@@ -45,10 +45,7 @@
       "categoria": "Mates",
       "precio": 44706,
       "descripcion": "",
-      "fotos": [
-        "/img/uploads/img_1633.jpg",
-        "/img/uploads/473d0692-0dc8-4b53-85e5-8d553bd53b5f.jpg"
-      ],
+      "fotos": [],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
@@ -78,10 +75,7 @@
       "categoria": "Mates",
       "precio": 19412,
       "descripcion": "",
-      "fotos": [
-        "/img/uploads/img_1636.jpg",
-        "/img/uploads/img_1641.jpg"
-      ],
+      "fotos": [],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
