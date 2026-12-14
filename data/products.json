@@ -26,11 +26,16 @@
       "link_pago": ""
     },
     {
-      "nombre": "Torpedo Alpaca cincelado",
+      "nombre": "Torpedo de Alpaca Cincelado",
       "categoria": "Mates",
       "precio": 32941,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Mate torpedo de calabaza natural, con virola de alpaca cincelada y revestimiento de cuero. Disponible en dos colores: negro y marrón borravino.",
+      "fotos": [
+        "/img/uploads/img_3231.jpg",
+        "/img/uploads/img_3232.jpg",
+        "/img/uploads/img_3233.jpg",
+        "/img/uploads/img_3234.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
