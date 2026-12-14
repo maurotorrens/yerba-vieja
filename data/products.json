@@ -41,16 +41,7 @@
         "/img/uploads/img_3234.jpeg",
         "/img/uploads/img_3233.jpeg"
       ],
-      "atributos": [
-        {
-          "nombre": "Color",
-          "valor": "Negro"
-        },
-        {
-          "nombre": "Color",
-          "valor": "Marrón borravino"
-        }
-      ],
+      "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
@@ -65,21 +56,14 @@
       "link_pago": ""
     },
     {
-      "nombre": "Torpedo Alpaca liso",
-      "categoria": "Mates",
-      "precio": 28235,
-      "descripcion": "",
-      "fotos": [],
-      "atributos": [],
-      "sin_stock": false,
-      "link_pago": ""
-    },
-    {
       "nombre": "Torpedo Cincelado en Lacre",
       "categoria": "Mates",
       "precio": 44706,
       "descripcion": "",
-      "fotos": [],
+      "fotos": [
+        "/img/uploads/img_1633.jpg",
+        "/img/uploads/473d0692-0dc8-4b53-85e5-8d553bd53b5f.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
@@ -109,7 +93,10 @@
       "categoria": "Mates",
       "precio": 19412,
       "descripcion": "",
-      "fotos": [],
+      "fotos": [
+        "/img/uploads/img_1636.jpg",
+        "/img/uploads/img_1641.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
