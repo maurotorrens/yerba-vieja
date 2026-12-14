@@ -41,11 +41,14 @@
       "link_pago": ""
     },
     {
-      "nombre": "Torpedo Alpaca cincelado doble bronce",
+      "nombre": "Torpedo Alpaca Cincelado Doble Bronce",
       "categoria": "Mates",
       "precio": 37647,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Mate torpedo de calabaza, con virola de alpaca cincelada y doble aro de bronce. Revestimiento de cuero color negro.",
+      "fotos": [
+        "/img/uploads/img_5417.jpg",
+        "/img/uploads/img_5418.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
@@ -54,8 +57,11 @@
       "nombre": "Torpedo Cincelado en Lacre",
       "categoria": "Mates",
       "precio": 44706,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Mate torpedo de calabaza, con virola cincelada en lacre y revestimiento de cuero en color negro.",
+      "fotos": [
+        "/img/uploads/img_1631.jpg",
+        "/img/uploads/img_1633.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
@@ -64,18 +70,25 @@
       "nombre": "Mate Campero",
       "categoria": "Mates",
       "precio": 47059,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Mate Campero de madera de algarrobo, con acabado pintado y disponible en dos variantes: blanco y negro, o con diseño multicolor en tonos pastel.",
+      "fotos": [
+        "/img/uploads/img_5426.jpg",
+        "/img/uploads/img_5424.jpg",
+        "/img/uploads/img_5420.jpg",
+        "/img/uploads/img_5421.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Criollo",
+      "nombre": "Criollo Coquito",
       "categoria": "Mates",
       "precio": 16471,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Mate criollo tipo coquito, elaborado en calabaza y con base de cuero crudo. Su diseño conserva la forma tradicional de cuerpo bajo y redondeado.",
+      "fotos": [
+        "/img/uploads/img_3244.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
@@ -84,18 +97,25 @@
       "nombre": "Camionero de Algarrobo Laqueado",
       "categoria": "Mates",
       "precio": 19412,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Mate camionero de madera de algarrobo, con acabado laqueado y virola de acero lisa. Su diseño conserva la forma tradicional camionera, con las vetas de la madera visibles bajo el laqueado.",
+      "fotos": [
+        "/img/uploads/img_1636.jpg",
+        "/img/uploads/img_1641.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Imperial de Acero liso",
+      "nombre": "Imperial de Acero Liso",
       "categoria": "Mates",
       "precio": 28235,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Mate imperial de acero inoxidable, con virola lisa del mismo material y cuerpo de forma tradicional imperial. Su diseño presenta un acabado uniforme color negro.",
+      "fotos": [
+        "/img/uploads/img_1644.jpg",
+        "/img/uploads/img_5386.jpg",
+        "/img/uploads/c89f6e50-e1b8-4684-a827-a714d0dff4b6.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
@@ -104,8 +124,12 @@
       "nombre": "Imperial de Algarrobo Guarda Acero",
       "categoria": "Mates",
       "precio": 29412,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Mate imperial de madera de algarrobo, con virola de acero y guarda decorativa. Su cuerpo conserva la forma tradicional imperial, con las vetas naturales de la madera a la vista.",
+      "fotos": [
+        "/img/uploads/img_5388.jpg",
+        "/img/uploads/img_5389.jpg",
+        "/img/uploads/img_5392.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
@@ -114,8 +138,14 @@
       "nombre": "Mate Galleta",
       "categoria": "Mates",
       "precio": 23530,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Mate tipo galleta de calabaza natural, con base de cuero crudo. Su diseño se caracteriza por su cuerpo bajo y redondeado, con una forma achatada.",
+      "fotos": [
+        "/img/uploads/img_2598.jpg",
+        "/img/uploads/img_2593.jpg",
+        "/img/uploads/img_2595.jpg",
+        "/img/uploads/img_2600.jpg",
+        "/img/uploads/img_2599.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
@@ -124,68 +154,91 @@
       "nombre": "Mate Criollo Uruguayo",
       "categoria": "Mates",
       "precio": 35294,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Mate criollo tipo uruguayo, elaborado en calabaza natural, con virola de acero lisa. Presenta un cuerpo de forma redondeada y boca ancha, con su respectiva base de cuero crudo.",
+      "fotos": [
+        "/img/uploads/cad47e3f-a121-4e9b-aad2-8a2cb0450a3c.jpg",
+        "/img/uploads/1a706cab-688e-4a69-9d44-5855d6d1b4cf.jpg",
+        "/img/uploads/9094d278-567a-48a9-9670-18864190265c.jpg",
+        "/img/uploads/a87a2e12-3adb-4abc-baef-dfcff72b3c40.jpg",
+        "/img/uploads/13a8b73e-f7c3-47f3-b604-ed0e33272604.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Bombilla acero mini",
+      "sin_stock": false,
+      "nombre": "Criollo con Base de Pelo",
+      "descripcion": "Mate criollo de calabaza, con base revestida en cuero con terminación de pelo. Conserva la forma tradicional criolla.",
+      "categoria": "Mates",
+      "precio": 21176,
+      "fotos": [
+        "/img/uploads/img_3226.jpg",
+        "/img/uploads/img_3227.jpg",
+        "/img/uploads/img_3230.jpg"
+      ]
+    },
+    {
+      "nombre": "Bombilla Acero inox Pico de Loro Mini",
       "categoria": "Bombillas",
       "precio": 6471,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Bombilla mini de acero inoxidable, de 16 cm de largo. Cuenta con boquilla y filtro inferior integrados, ideal para mates de tamaño pequeño.",
+      "fotos": [
+        "/img/uploads/img_5434.jpg",
+        "/img/uploads/img_5435.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Bombilla acero",
+      "nombre": "Bombilla Acero inox Pico de Loro ",
       "categoria": "Bombillas",
       "precio": 6471,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Bombilla de acero inoxidable de 18 cm de largo, con diseño tipo pico de loro. Presenta una boquilla curva y filtro inferior para una correcta filtración de la yerba.",
+      "fotos": [
+        "/img/uploads/img_5441.jpg",
+        "/img/uploads/img_5442.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Bombilla acero recta",
+      "nombre": "Bombilla Acero inox Semi Recta",
       "categoria": "Bombillas",
       "precio": 6471,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Bombilla de acero inoxidable de 18 cm de largo, con diseño semi recto y boquilla ligeramente inclinada. Cuenta con filtro inferior para la correcta filtración de la yerba.",
+      "fotos": [
+        "/img/uploads/img_5439.jpg",
+        "/img/uploads/img_5440.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Bombilla acero trenzada",
+      "nombre": "Bombilla Trenzada  Acero inox Pico de Loro mini ",
       "categoria": "Bombillas",
       "precio": 6471,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Bombilla mini de acero inoxidable de 16 cm de largo, con diseño trenzado y formato pico de loro. Presenta una boquilla curva y filtro inferior para la filtración de la yerba.",
+      "fotos": [
+        "/img/uploads/img_5432.jpg",
+        "/img/uploads/img_5433.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Bombilla resorte",
-      "categoria": "Bombillas",
-      "precio": 2353,
-      "descripcion": "",
-      "fotos": [],
-      "atributos": [],
-      "sin_stock": false,
-      "link_pago": ""
-    },
-    {
-      "nombre": "Bombillón acero pico de loro",
+      "nombre": "Bombillón Acero inox Pico de Loro",
       "categoria": "Bombillas",
       "precio": 8235,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Bombillón de acero inoxidable, con diseño tipo pico de loro y boquilla curva. ",
+      "fotos": [
+        "/img/uploads/img_5436.jpg",
+        "/img/uploads/img_5437.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
@@ -194,28 +247,36 @@
       "nombre": "Matera Ecocuero",
       "categoria": "Materas",
       "precio": 17647,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Matera confeccionada en ecocuero, con compartimento principal y divisor interno para organizar los accesorios del equipo de mate.",
+      "fotos": [
+        "/img/uploads/img_5407.jpg",
+        "/img/uploads/img_5408.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Matera Cuero negra",
+      "nombre": "Matera de Cuero Negra",
       "categoria": "Materas",
       "precio": 37647,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Matera confeccionada en cuero color negro, con compartimento principal y divisor interno para organizar y separar los elementos del equipo de mate.",
+      "fotos": [
+        "/img/uploads/img_5405.jpg",
+        "/img/uploads/img_5406.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
     },
     {
-      "nombre": "Matera Cuero Marrón",
+      "nombre": "Matera de Cuero Marrón",
       "categoria": "Materas",
       "precio": 41176,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Matera confeccionada en cuero color marrón, con compartimento principal y divisor interno para organizar y separar los elementos del equipo de mate.",
+      "fotos": [
+        "/img/uploads/img_5401.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
