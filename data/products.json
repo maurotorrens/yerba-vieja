@@ -11,14 +11,16 @@
       ],
       "atributos": [],
       "sin_stock": false,
-      "link_pago": "https://mpago.li/14aqUvk"
+      "link_pago": ""
     },
     {
-      "nombre": "Imperial Alpaca liso cuero labrado",
+      "nombre": "Imperial Virola de Alpaca Lisa Cuero Labrado",
       "categoria": "Mates",
       "precio": 35294,
-      "descripcion": "",
-      "fotos": [],
+      "descripcion": "Mate imperial de calabaza natural, con virola de alpaca lisa y revestimiento de cuero labrado en color marrón borravino. Su diseño presenta detalles de relieve en el cuero y terminación metálica lisa.",
+      "fotos": [
+        "/img/uploads/d57a18a3-74fc-49c7-acb0-a7654eba0e27.jpg"
+      ],
       "atributos": [],
       "sin_stock": false,
       "link_pago": ""
